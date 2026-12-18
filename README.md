@@ -16,4 +16,3 @@ Indonesia. Saya mengembangkan aplikasi (Flutter) dan game (Godot) di bawah label
 
 - Portfolio: https://fikrirozan.vercel.app
 - LinkedIn: https://www.linkedin.com/in/fikri-rozan-imadudin-3a5202382
-- Email: fikrirozan18@gmail.com
