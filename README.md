@@ -1,8 +1,10 @@
-![GitHub Contribution Snake](github-user-contribution.svg)
+<img src="jamair-games.png" alt="JAMAIR Games" width="140">
 
 # Fikri Rozan
 
 Indonesia. Saya mengembangkan aplikasi (Flutter) dan game (Godot) di bawah label **JAMAIR Games**.
+
+![GitHub Contribution Snake](github-user-contribution.svg)
 
 ## Project
 
