@@ -1,4 +1,4 @@
-<img src="jamair-games.png" alt="JAMAIR Games" width="140">
+<img src="jamair-header.png" alt="JAMAIR Games">
 
 # Fikri Rozan
 
