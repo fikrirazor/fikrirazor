@@ -1,4 +1,4 @@
-![Header](header.png)
+![GitHub Contribution Snake](github-user-contribution.svg)
 
 # Fikri Rozan
 
